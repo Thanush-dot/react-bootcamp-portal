@@ -1,16 +1,59 @@
-# React + Vite
+Bootcamp Management Platform (MERN Stack)
+🚀 A full-stack Bootcamp Management System built with the MERN stack (MongoDB, Express, React, Node.js). This project demonstrates role-based access control where users and publishers (admins) have different levels of authorization.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Features
 
-Currently, two official plugins are available:
+👤 User Role
+View all available bootcamps
+Browse bootcamp information easily
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠️ Publisher Role (Admin)
+Create new bootcamps
+Update existing bootcamps
+Create new courses for bootcamps
+Update existing courses
+Manage all bootcamp-related data
 
-## React Compiler
+🔒 Authentication & Authorization
+Secure login system using JWT (JSON Web Tokens)
+Role-based access ensures that users can only access what they’re authorized to
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🛠️ Tech Stack
+Frontend: React.js, Context API, Tailwind CSS
+Backend: Node.js, Express.js
+Database: MongoDB (with MongoDB Compass for management)
+API Testing: Postman
 
-## Expanding the ESLint configuration
+📡 API & Data Flow
+Backend APIs tested with Postman
+Frontend consumes the APIs securely
+State management handled with React Context API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+💡 Learning Outcomes
+Implemented role-based access control in a real-world project
+Practiced building secure REST APIs
+Strengthened skills in React frontend development
+Hands-on experience with MongoDB CRUD operations
+Learned to integrate and test full-stack applications
+
+🚀 How to Run Locally
+Clone the repository
+git clone https://github.com/your-username/mern-bootcamp-platform.git
+
+Navigate into the project folder
+cd mern-bootcamp-platform
+
+
+Install dependencies for both backend and frontend
+cd backend && npm install  
+cd ../frontend && npm install
+
+Set up your environment variables in a .env file (MongoDB URI, JWT secret, etc.)
+Run the backend and frontend
+
+# in backend folder
+npm run dev  
+
+# in frontend folder
+npm run dev
+Open the project in your browser at http://localhost:3000
